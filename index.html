@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CodesoarBilling</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .login-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .form-input {
+            transition: all 0.3s ease;
+        }
+        .form-input:focus-within {
+            box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.5); /* Indigo focus ring */
+            border-color: #6366f1;
+        }
+        .btn-primary {
+            background-image: linear-gradient(to right, #4f46e5, #6366f1);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px 0 rgba(79, 70, 229, 0.3);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 7px 20px 0 rgba(79, 70, 229, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="flex items-center justify-center min-h-screen">
+        <div class="relative flex flex-col m-6 space-y-8 bg-white shadow-2xl rounded-2xl md:flex-row md:space-y-0">
+            <!-- Left Side -->
+            <div class="relative flex flex-col justify-center p-8 text-center text-white login-gradient rounded-2xl md:w-1/2">
+                <div class="absolute inset-0 bg-black opacity-20 rounded-2xl"></div>
+                <div class="z-10">
+                    <div class="flex justify-center mb-4">
+                        <i data-feather="send" class="w-16 h-16"></i>
+                    </div>
+                    <h1 class="mb-3 text-4xl font-extrabold tracking-tight">CodesoarBilling</h1>
+                    <p class="text-lg font-light text-indigo-100">
+                        Effortless billing and invoicing to help your business take flight.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="flex flex-col justify-center p-8 md:p-14 md:w-1/2">
+                <h2 class="mb-3 text-4xl font-bold text-gray-800">Welcome Back</h2>
+                <p class="mb-8 text-gray-500">Please enter your details to sign in.</p>
+                
+                <form class="space-y-6">
+                    <!-- Email Input -->
+                    <div class="relative flex items-center border-2 border-gray-200 rounded-lg form-input">
+                        <i data-feather="mail" class="w-5 h-5 mx-3 text-gray-400"></i>
+                        <input type="email" name="email" id="email" class="w-full p-3 pr-4 text-gray-700 bg-transparent outline-none" placeholder="your.email@example.com" required>
+                    </div>
+
+                    <!-- Password Input -->
+                    <div class="relative flex items-center border-2 border-gray-200 rounded-lg form-input">
+                        <i data-feather="lock" class="w-5 h-5 mx-3 text-gray-400"></i>
+                        <input type="password" name="password" id="password" class="w-full p-3 pr-4 text-gray-700 bg-transparent outline-none" placeholder="Enter your password" required>
+                    </div>
+
+                    <!-- Remember Me & Forgot Password -->
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="remember" class="w-4 h-4 text-indigo-600 bg-gray-100 border-gray-300 rounded focus:ring-indigo-500">
+                            <label for="remember" class="ml-2 text-sm text-gray-600">Remember me</label>
+                        </div>
+                        <a href="#" class="text-sm font-medium text-indigo-600 hover:text-indigo-500">Forgot password?</a>
+                    </div>
+
+                    <!-- Login Button -->
+                    <button type="submit" class="w-full py-3 font-semibold text-white rounded-lg btn-primary">
+                        Sign In
+                    </button>
+                </form>
+
+                <!-- Sign Up Link -->
+                <div class="mt-8 text-center">
+                    <p class="text-gray-600">Don't have an account? <a href="#" class="font-medium text-indigo-600 hover:underline">Sign up now</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+    </script>
+
+</body>
+</html>
